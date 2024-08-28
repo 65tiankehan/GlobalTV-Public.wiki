@@ -1,4 +1,4 @@
-# 全球影视资源项目 Wiki
+# Global TV 项目 Wiki
 
 ## 1. 项目介绍
 - **项目名称**：GlobalTV
