@@ -14,34 +14,30 @@
 
 ## 3. 技术栈
 - **前端**：
-  - HTML/CSS/JavaScript
-  - React/Angular/Vue.js
+  - Vue
+  - Vue.js
 - **后端**：
   - Node.js
-  - Express/Koa
+  - Elecltron
 - **数据库**：
-  - MySQL/MariaDB
-  - MongoDB
+  - indexedDB
 - **部署环境**：
-  - Docker
-  - Kubernetes
+  - electron-builder
 
 ## 4. 开发指南
 ### 4.1 环境搭建
 - **安装 Node.js 和 npm**
-- **安装 Docker**
-- **安装数据库（MySQL 或 MongoDB）**
 
 ### 4.2 项目启动
 1. 克隆项目仓库：
    
 ```bash
-git clone https://github.com/your-repo-url.git
+git clone git@github.com:65tiankehan/GlobalTV-Public.git
 ```
 2. 进入项目目录：
 
 ```bash 
-cd your-project-name
+cd GlobalTV-Public
 ```
 3. 安装依赖：
 ```bash 
@@ -53,10 +49,10 @@ npm start
 ```
 
 ## 7. 常见问题
-- **如何修改密码？**
-  - 用户可以在个人中心页面点击“修改密码”按钮，输入新密码并确认即可。
+- **如何更新应用？**
+  - 用户可以应用右上角设置图标点击后，展开的选项列表里，点击检查版本即可。
 - **如何搜索特定类型的电影？**
-  - 在搜索框中输入关键词，选择相应的分类进行筛选即可。
+  - 在搜索框中输入关键词即可。
 
 ## 8. 贡献指南
 ### 8.1 提交代码
@@ -67,6 +63,5 @@ npm start
 - 如果发现任何问题，请在 Issues 中报告，并提供详细的问题描述和复现步骤。
 
 ## 9. 联系方式
-- **项目负责人**：张三
-- **邮箱**：zhangsan@example.com
-- **社区论坛**：[全球影视资源社区](https://community.example.com)
+- **项目负责人**：65tiankehan
+- **邮箱**：870993238@qq.com
